@@ -1,0 +1,23 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  padding: 20px;
+}
+h1 { text-align: center; margin-bottom: 30px; }
+#downloadBtn {
+  display: block;
+  margin: 20px auto;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+.sector { margin: 15px 0; border-radius: 8px; padding: 15px; color: #fff; transition: all 0.5s ease; }
+.sector-name { font-size: 1.2em; font-weight: bold; margin-bottom: 10px; }
+.company { padding: 5px 10px; margin: 5px 5px 0 0; border-radius: 5px; background: rgba(255,255,255,0.15); display: inline-block; cursor: pointer; position: relative; }
+.arrow-up { color: #2ecc71; font-weight: bold; }
+.arrow-down { color: #e74c3c; font-weight: bold; }
+.arrow-neutral { color: #95a5a6; font-weight: bold; }
+.banking { background: #2ecc71; }
+.oilgas { background: #e67e22; }
+.cement { background: #9b59b6; }
+.fertilizer { background: #f1c40f; color: #000; }
